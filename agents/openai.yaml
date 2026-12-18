@@ -1,4 +1,4 @@
 interface:
   display_name: "刺猬星球 · 编剧与影像制作"
-  short_description: "剧本诊断、角色三视图、分镜提示词、Seedance 制作与样片复盘"
+  short_description: "剧本与三视图、导演分镜、群戏调度、Seedance 制作和样片验收"
   default_prompt: "用 $ciwei-xingqiu 处理指定的剧本或镜头，保留已确认的设定，检查人物与道具连续性。"
